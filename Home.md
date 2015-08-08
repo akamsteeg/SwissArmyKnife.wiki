@@ -19,4 +19,12 @@ install-package SwissArmyKnife -Pre
 
 * [Code](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods)
 * [Extension methods](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods)
+ * [`String`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods)
+ * [`StringBuilder`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-methods)
+ * [`AppendFormatLine()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-
+ * [`object`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Object-extension-methods)
+ * [`IComparable`](https://github.com/akamsteeg/SwissArmyKnife/wiki/IComparable-extension-methods)
+ * [`Stopwatch`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stopwatch-extension-methods)
+ * [`Stream`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stream-extension-methods)
 * [Performance-oriented utility classes](https://github.com/akamsteeg/SwissArmyKnife/wiki/Performance-oriented-utility-classes)
+ * [Bloom filter](https://github.com/akamsteeg/SwissArmyKnife/wiki/Bloom-filter)
