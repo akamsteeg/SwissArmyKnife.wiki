@@ -1,6 +1,6 @@
 # Overview
 
-SwissArmyKnife adds the following extension methods to `string`:
+SwissArmyKnife adds the following extension methods to [`string`](https://msdn.microsoft.com/en-us/library/system.string(v=vs.110).aspx):
 
 * [`FormatWith()`](#formatwith)
 
