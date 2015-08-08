@@ -17,7 +17,7 @@ install-package SwissArmyKnife -Pre
 
 # Contents
 
-* [Code](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods)
+* [Code](https://github.com/akamsteeg/SwissArmyKnife/wiki/Code)
 * [Extension methods](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods)
  * [`String`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods)
  * [`StringBuilder`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-methods)
