@@ -27,3 +27,4 @@ install-package SwissArmyKnife -Pre
  * [`Stream`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stream-extension-methods)
 * [Performance-oriented utility classes](https://github.com/akamsteeg/SwissArmyKnife/wiki/Performance-oriented-utility-classes)
  * [Bloom filter](https://github.com/akamsteeg/SwissArmyKnife/wiki/Bloom-filter)
+ * [Generic object pool](https://github.com/akamsteeg/SwissArmyKnife/wiki/Generic-object-pool)
