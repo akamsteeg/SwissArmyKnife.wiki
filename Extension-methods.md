@@ -11,8 +11,8 @@ using SwissArmyKnife.Extensions;
 
 # Overview
 
-* `String`
- * `FormatWith()`
+* [`String`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods)
+ * [`FormatWith()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods#formatwith)
 * `StringBuilder`
  * `AppendFormatLine()`
 * `object`
