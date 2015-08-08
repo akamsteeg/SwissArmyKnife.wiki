@@ -9,7 +9,7 @@ SwissArmyKnife's code is fully documented and unit tested C# code, with a lot of
 # Contents
 
 * [Principles](#principles)
-* [Compile the code](#compilethecode)
+* [Compile the code](#compile-the-code)
 
 # Principles
 
