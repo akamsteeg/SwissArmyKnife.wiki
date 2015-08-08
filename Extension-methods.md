@@ -19,7 +19,7 @@ using SwissArmyKnife.Extensions;
  * [`IsAnyOf()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Object-extension-methods#isanyof)
 * [`IComparable`](https://github.com/akamsteeg/SwissArmyKnife/wiki/IComparable-extension-methods)
  * [`IsBetween()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/IComparable-extension-methods#isbetween)
-* `Stopwatch`
- * `GetElapsedAndRestart()`
+* [`Stopwatch`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stopwatch-extension-methods)
+ * [`GetElapsedAndRestart()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stopwatch-extension-methods#getelapsedandrestart)
 * `Stream`
  * `Reset()`
