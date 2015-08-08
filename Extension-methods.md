@@ -15,8 +15,8 @@ using SwissArmyKnife.Extensions;
  * [`FormatWith()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods#formatwith)
 * [`StringBuilder`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-methods)
  * [`AppendFormatLine()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-methods#appendformatline)
-* `object`
- * `IsAnyOf()`
+* [`object`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Object-extension-methods)
+ * [`IsAnyOf()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Object-extension-methods#isanyof)
 * `IComparable`
  * `IsBetween()`
 * `Stopwatch`
