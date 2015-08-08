@@ -21,5 +21,5 @@ using SwissArmyKnife.Extensions;
  * [`IsBetween()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/IComparable-extension-methods#isbetween)
 * [`Stopwatch`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stopwatch-extension-methods)
  * [`GetElapsedAndRestart()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stopwatch-extension-methods#getelapsedandrestart)
-* `Stream`
- * `Reset()`
+* [`Stream`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stream-extension-methods)
+ * [`Reset()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stream-extension-methods#reset)
