@@ -2,7 +2,7 @@
 
 SwissArmyKnife adds the following extension methods to [`StringBuilder`](https://msdn.microsoft.com/en-us/library/system.text.stringbuilder(v=vs.110).aspx):
 
-* `AppendFormatLine()`
+* [`AppendFormatLine()`](#appendformatline)
 
 # AppendFormatLine()
 
