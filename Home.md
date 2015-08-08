@@ -1,6 +1,6 @@
 # Introduction
 
-SwissArmyKnife is a utility library with useful performance-optimised [extension methods](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods) and performance-oriented utility classes.
+SwissArmyKnife is a utility library with useful performance-optimised [extension methods](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods) and [performance-oriented utility classes](https://github.com/akamsteeg/SwissArmyKnife/wiki/Performance-oriented-utility-classes).
 
 Supported .NET frameworks:
 * .NET 3.5
@@ -19,3 +19,4 @@ install-package SwissArmyKnife -Pre
 
 * [Code](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods)
 * [Extension methods](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods)
+* [Performance-oriented utility classes](https://github.com/akamsteeg/SwissArmyKnife/wiki/Performance-oriented-utility-classes)
