@@ -9,9 +9,8 @@ Supported .NET frameworks:
 
 # Installation
 
-SwissArmyKnife is available [as NuGet package](https://www.nuget.org/packages/SwissArmyKnife/)
+SwissArmyKnife is available [as NuGet package](https://www.nuget.org/packages/SwissArmyKnife/):
 
-Installation
 ```
 install-package SwissArmyKnife -Pre
 ```
