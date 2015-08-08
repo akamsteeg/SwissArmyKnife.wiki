@@ -2,7 +2,7 @@
 
 SwissArmyKnife adds the following extension methods to `string`:
 
-* [`FormatWith()`](#FormatWith)
+* [`FormatWith()`](#formatwith)
 
 # FormatWith()
 
