@@ -17,4 +17,5 @@ install-package SwissArmyKnife -Pre
 
 # Contents
 
+* [Code](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods)
 * [Extension methods](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods)
