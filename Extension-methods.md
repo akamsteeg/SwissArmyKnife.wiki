@@ -13,8 +13,8 @@ using SwissArmyKnife.Extensions;
 
 * [`String`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods)
  * [`FormatWith()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods#formatwith)
-* `StringBuilder`
- * `AppendFormatLine()`
+* [`StringBuilder`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-methods)
+ * [`AppendFormatLine()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-methods#appendformatline)
 * `object`
  * `IsAnyOf()`
 * `IComparable`
