@@ -9,7 +9,7 @@ Just add a `using` to your C# or Visual Basic file:
 using SwissArmyKnife.Extensions;
 ```
 
-# Overview
+# Contents
 
 * [`String`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods)
  * [`FormatWith()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods#formatwith)
