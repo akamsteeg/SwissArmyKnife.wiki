@@ -3,6 +3,7 @@
 SwissArmyKnife adds the following extension methods to [`string`](https://msdn.microsoft.com/en-us/library/system.string(v=vs.110).aspx):
 
 * [`FormatWith()`](#formatwith)
+* [`Truncate()`](#truncate)
 
 # FormatWith()
 
@@ -31,3 +32,33 @@ Or, when throwing exceptions:
 ```csharp
 if (degreesCelcius < -273.15)
     throw new ArgumentOutOfRangeException(nameof(degreesCelcius), "The specified temperature is {0} but it cannot be below 0K (-271,15)".FormatWith(degreesCelcius));
+
+# Truncate()
+
+The `Truncate()` extension method is a shorthand for the [`SubString()`](https://msdn.microsoft.com/en-us/library/system.string.substring(v=vs.110).aspx) method. With `SubString()` you have to write a verbose command:
+
+```csharp
+var s = "lorem ipsum dolor sit amet";
+
+var sTruncated = s.SubString(0, 5); // "lorem"
+```
+
+This is especially true when you want to append a suffix:
+
+```csharp
+var s = "lorem ipsum dolor sit amet";
+
+var sTruncated = s.SubString(0, 5) + "..."; // or String.Format()
+```
+
+With `Truncate()` the call in both situations gets shorter:
+
+```csharp
+var s = "lorem ipsum dolor sit amet";
+
+var sTruncated = s.Truncate(5); // lorem
+
+// Or with suffix:
+
+var sTruncated = s.Truncate(5, "..."); // "lorem..."
+```
