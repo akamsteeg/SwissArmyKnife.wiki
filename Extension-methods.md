@@ -13,6 +13,7 @@ using SwissArmyKnife.Extensions;
 
 * [`String`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods)
  * [`FormatWith()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods#formatwith)
+ * [`Truncate()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods#truncate)
 * [`StringBuilder`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-methods)
  * [`AppendFormatLine()`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-methods#appendformatline)
 * [`object`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Object-extension-methods)
