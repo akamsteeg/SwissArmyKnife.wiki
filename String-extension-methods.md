@@ -32,6 +32,7 @@ Or, when throwing exceptions:
 ```csharp
 if (degreesCelcius < -273.15)
     throw new ArgumentOutOfRangeException(nameof(degreesCelcius), "The specified temperature is {0} but it cannot be below 0K (-271,15)".FormatWith(degreesCelcius));
+```
 
 # Truncate()
 
