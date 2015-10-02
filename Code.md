@@ -5,6 +5,7 @@ SwissArmyKnife's code is fully documented and unit tested C# code, with a lot of
 * .NET 3.5
 * .NET 4.0
 * .NET 4.5
+* .NET 4.6
 
 # Contents
 
