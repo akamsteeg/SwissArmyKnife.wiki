@@ -3,6 +3,11 @@ Correctly implementing the [dispose pattern](https://en.wikipedia.org/wiki/Dispo
 
 The `Disposable` base class saves you from doing all the hard work yourself. It is a complete and thread-safe implementation of the dispose pattern that serves as an almost drop-in replacement for `IDisposable`.
 
+# Contents
+
+* [Implementation](#implementation)
+* [Operations on disposed objects](#operations-on-disposed-objects)
+
 # Implementation
 Instead of implementing `IDisposable` yourself your classes just extend `Disposable`:
 
