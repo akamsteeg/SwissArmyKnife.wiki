@@ -9,4 +9,4 @@ using SwissArmyKnife;
 ```
 
 # Contents
-[`Disposable`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Disposable)
+* [`Disposable`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Disposable)
