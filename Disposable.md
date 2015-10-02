@@ -41,7 +41,7 @@ public class demo : Disposable
 }
 ```
 
-# Prevent errors when calling methods on a disposed object
+# Operations on disposed objects
 Calling methods on disposed objects can lead to unwanted state changes and data corruption. To prevent that, all public methods must check the disposed state before modifying any internal or external data.
 
 `Dispose` provides two ways of doing that. The first and recommended one is calling `ThrowIfDisposed()` as the very first statement inside a method. If just checks if the object is disposed, and if it is it throws an `ObjectDisposedException`.
