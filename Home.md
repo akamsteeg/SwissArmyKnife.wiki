@@ -18,6 +18,8 @@ install-package SwissArmyKnife -Pre
 # Contents
 
 * [Code](https://github.com/akamsteeg/SwissArmyKnife/wiki/Code)
+* [Misc](https://github.com/akamsteeg/SwissArmyKnife/wiki/Miscellaneous-classes)
+ * [Disposable](https://github.com/akamsteeg/SwissArmyKnife/wiki/Disposable)
 * [Extension methods](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods)
  * [`String`](https://github.com/akamsteeg/SwissArmyKnife/wiki/String-extension-methods)
  * [`StringBuilder`](https://github.com/akamsteeg/SwissArmyKnife/wiki/StringBuilder-extension-methods)
