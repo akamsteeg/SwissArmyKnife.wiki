@@ -80,3 +80,24 @@ var result = s.IsNullOrEmpty(); // True
 string s = "lorem ipsum";
 var result = s.IsNullOrEmpty(); // false
 ```
+
+# IsNullOrWhiteSpace()
+
+Code like [`string.IsNullOrWhiteSpace(string)`](https://msdn.microsoft.com/en-us/library/system.string.isnullorwhitespace(v=vs.110).aspx) can be replaced by `"lorem ipsum".IsNullOrWhiteSpace()`.
+
+```csharp
+string s = null;
+var result = s.IsNullOrWhiteSpace(); // True
+
+// Empty string
+string s = string.Empty;
+var result = s.IsNullOrWhiteSpace(); // True
+
+// Whitespace string
+string s = " ";
+var result = s.IsNullOrWhiteSpace(); // True
+
+// Not-empty string
+string s = "lorem ipsum";
+var result = s.IsNullOrEmpty(); // false
+```
