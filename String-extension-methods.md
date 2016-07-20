@@ -63,3 +63,20 @@ var sTruncated = s.Truncate(5); // lorem
 
 var sTruncated = s.Truncate(5, "..."); // "lorem..."
 ```
+
+# IsNullOrEmpty()
+
+With `IsNullOrEmpty()` extension method, code like [`string.IsNullOrEmpty(string)`](https://msdn.microsoft.com/en-us/library/system.string.isnullorempty(v=vs.110).aspx) are replaced by `"lorem ipsum".IsNullOrEmpty()`.
+
+```csharp
+string s = null;
+var result = s.IsNullOrEmpty(); // True
+
+// Empty string
+string s = string.Empty;
+var result = s.IsNullOrEmpty(); // True
+
+// Not-empty string
+string s = "lorem ipsum";
+var result = s.IsNullOrEmpty(); // false
+```
