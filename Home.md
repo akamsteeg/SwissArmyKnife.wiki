@@ -13,7 +13,7 @@ Supported .NET frameworks:
 SwissArmyKnife is available [as NuGet package](https://www.nuget.org/packages/SwissArmyKnife/):
 
 ```
-install-package SwissArmyKnife -Pre
+install-package SwissArmyKnife
 ```
 
 # Contents
