@@ -16,6 +16,8 @@ SwissArmyKnife is available [as NuGet package](https://www.nuget.org/packages/Sw
 install-package SwissArmyKnife
 ```
 
+Symbols are available from SymbolSource.org.
+
 # Contents
 
 * [Code](https://github.com/akamsteeg/SwissArmyKnife/wiki/Code)
