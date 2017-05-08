@@ -46,4 +46,4 @@ SwissArmyKnife keeps the external dependencies to a minimum. It only depends, li
 
 # Compile the code
 
-Since SwissArmyKnife is written in C#6 you need at least Visual Studio 2015. The free [Community edition](https://www.visualstudio.com/products/visual-studio-community-vs) is perfectly fine.
+Since SwissArmyKnife is written in C#6 you need at least Visual Studio 2017. The free [Community edition](https://www.visualstudio.com/products/visual-studio-community-vs) is perfectly fine.
