@@ -2,10 +2,10 @@
 
 SwissArmyKnife's code is fully documented and unit tested C# code, with a lot of benchmarks using [MiniBench.Skeet](https://github.com/minibench/minibench.skeet). It's fully CLS compliant for complete compatibility with other .NET languages like VB.net and targets multiple .NET frameworks:
 
-* .NET 3.5
 * .NET 4.0
 * .NET 4.5
 * .NET 4.6
+* NETSTANDARD 1.5
 
 # Contents
 
