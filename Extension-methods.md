@@ -6,7 +6,7 @@ SwissArmyKnife contains a collection of useful performance-optimised [extension 
 Just add a `using` to your C# or Visual Basic file:
 
 ```csharp
-using SwissArmyKnife.Extensions;
+using SwissArmyKnife;
 ```
 
 # Contents
