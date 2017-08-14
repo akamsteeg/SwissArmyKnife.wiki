@@ -6,6 +6,7 @@ SwissArmyKnife adds the following extension methods to [`string`](https://msdn.m
 * [`Truncate()`](#truncate)
 * [`IsNullOrEmpty()`](#isnullorempty)
 * [`IsNullOrWhiteSpace()`](#isnullorwhitespace)
+* [`Contains()`](#contains)
 
 # FormatWith()
 
