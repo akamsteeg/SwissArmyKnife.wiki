@@ -103,3 +103,15 @@ var result = s.IsNullOrWhiteSpace(); // True
 string s = "lorem ipsum";
 var result = s.IsNullOrEmpty(); // false
 ```
+
+# Contains()
+
+An override to the built-in [`string.Contains(string)`](https://msdn.microsoft.com/en-us/library/system.string.contains(v=vs.110).aspx) method for case-(in)sensitive checking if the value is present in the source.
+
+```csharp
+var s = "Lorem Ipsum";
+
+s.Contains("ipsum", StringComparison.InvariantCultureIgnoreCase); // True
+
+s.Contains("ipsum", StringComparison.InvariantCulture); // False
+```
