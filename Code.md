@@ -1,6 +1,6 @@
 # Overview
 
-SwissArmyKnife's code is fully documented and unit tested C# code, with a lot of benchmarks using [BenchmarkDotNet](http://benchmarkdotnet.org). It's fully CLS compliant for complete compatibility with other .NET languages like VB.net and targets multiple .NET frameworks:
+SwissArmyKnife's code is fully documented and unit tested C# code, with a lot of benchmarks using [BenchmarkDotNet](http://benchmarkdotnet.org). It's fully compatible with other .NET languages like VB.net and targets multiple .NET frameworks:
 
 * .NET 4.0
 * .NET 4.5
