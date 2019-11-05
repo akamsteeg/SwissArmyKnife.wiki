@@ -2,10 +2,8 @@
 
 SwissArmyKnife's code is fully documented and unit tested C# code, with a lot of benchmarks using [BenchmarkDotNet](http://benchmarkdotnet.org). It's fully compatible with other .NET languages like VB.net and targets multiple .NET frameworks:
 
-* .NET 4.0
-* .NET 4.5
-* .NET 4.6
-* NETSTANDARD 1.5
+* .NET 4.6.1
+* NETSTANDARD 2.0
 
 # Contents
 
@@ -28,7 +26,7 @@ SwissArmyKnife builds with no errors or warnings. To enforce this, the project s
 
 ## Unit test everything
 
-Every public (`public` or `protected`) method or class is unit tested using [Nunit](https://github.com/nunit/nunit).
+Every public (`public` or `protected`) method or class is unit tested using [xUnit](https://xunit.net/).
 
 ## (XML) Documentation for everything
 
