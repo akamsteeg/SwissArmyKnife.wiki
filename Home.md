@@ -1,11 +1,9 @@
 # Introduction
 
-SwissArmyKnife is a utility library with useful performance-optimised [extension methods](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods) and [performance-oriented utility classes](https://github.com/akamsteeg/SwissArmyKnife/wiki/Performance-oriented-utility-classes).
+SwissArmyKnife is a utility library with useful performance-optimised [extension methods](https://github.com/akamsteeg/SwissArmyKnife/wiki/Extension-methods) and utility classes.
 
 Supported .NET frameworks:
-* .NET 4.0
-* .NET 4.5
-* .NET 4.6
+* .NET 4.6.1
 * .NETSTANDARD 1.5
 
 # Installation
@@ -30,6 +28,3 @@ Symbols are available from SymbolSource.org.
   * [`IComparable`](https://github.com/akamsteeg/SwissArmyKnife/wiki/IComparable-extension-methods)
   * [`Stopwatch`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stopwatch-extension-methods)
   * [`Stream`](https://github.com/akamsteeg/SwissArmyKnife/wiki/Stream-extension-methods)
-* [Performance-oriented utility classes](https://github.com/akamsteeg/SwissArmyKnife/wiki/Performance-oriented-utility-classes)
-  * [Bloom filter](https://github.com/akamsteeg/SwissArmyKnife/wiki/Bloom-filter)
-  * [Generic object pool](https://github.com/akamsteeg/SwissArmyKnife/wiki/Generic-object-pool)
