@@ -4,7 +4,7 @@ SwissArmyKnife is a utility library with useful performance-optimised [extension
 
 Supported .NET frameworks:
 * .NET 4.6.1
-* .NETSTANDARD 1.5
+* .NETSTANDARD 2.0
 
 # Installation
 
