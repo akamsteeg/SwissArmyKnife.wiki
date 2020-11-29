@@ -56,3 +56,23 @@ if (example.IsAnyOf(State.Closed, State.Faulted))
     // PANIC!
 }
 ```
+
+Passing `IEnumerable<T>` implementations like an array or a `List<T>` is also supported:
+
+```csharp
+
+var example = "lorem";
+if (example.IsAnyOf(new [] { "lorem", "ipsum", "dolor" }))
+{
+    // do something
+}
+```
+
+```csharp
+
+var example = "lorem";
+if (example.IsAnyOf(new List<string>() { "lorem", "ipsum", "dolor" }))
+{
+    // do something
+}
+```
